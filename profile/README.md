@@ -1,71 +1,109 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/PHARMACEUTIQUE1/.github/main/assets/banner.png" alt="PHARMACEUTIQUE1" width="100%">
+</p>
 
-# 👋 Bienvenue sur PHARMACEUTIQUE1 • AI & Data Science
+<h1 align="center">💊 PHARMACEUTIQUE1 • AI & Data Science</h1>
 
-> **Des projets concrets en Data Science, Intelligence Artificielle et Machine Learning appliqués à l'industrie pharmaceutique.**
-
----
-
-## À propos
-
-Cette organisation GitHub regroupe mes projets personnels réalisés dans le cadre de mon apprentissage et de mon perfectionnement en **Data Science**, **Machine Learning** et **Intelligence Artificielle**.
-
-Chaque projet s'appuie sur des **données publiques** afin d'explorer des problématiques réelles, développer des solutions analytiques et mettre en pratique des méthodes modernes de traitement des données.
+<p align="center">
+Projets personnels en Data Science, Intelligence Artificielle et Analyse de données appliqués à l'industrie pharmaceutique.
+</p>
 
 ---
 
-## 🎯 Objectifs
+# 👋 Bienvenue
 
-- Transformer des données publiques en informations exploitables.
-- Automatiser les analyses de données.
-- Concevoir des modèles de Machine Learning.
-- Développer des tableaux de bord et des visualisations.
-- Construire un portfolio de projets reproductibles.
-- Partager les bonnes pratiques en Data Science.
+Bienvenue sur **PHARMACEUTIQUE1**.
+
+Cette organisation GitHub regroupe mes projets personnels développés principalement avec **R**, autour de la **Data Science**, de l'analyse statistique, de la Business Intelligence et, progressivement, de l'Intelligence Artificielle.
+
+L'objectif est de transformer des données publiques en analyses exploitables, tableaux de bord et modèles analytiques tout en développant mes compétences sur des problématiques réelles du secteur pharmaceutique.
 
 ---
 
-## 📂 Domaines explorés
+# 🎯 Objectifs
+
+- Explorer des jeux de données publics.
+- Réaliser des analyses statistiques reproductibles.
+- Développer des tableaux de bord interactifs.
+- Automatiser les traitements de données.
+- Construire progressivement des modèles de Machine Learning.
+- Constituer un portfolio professionnel.
+
+---
+
+# 📊 Domaines d'application
 
 - 💊 Industrie pharmaceutique
-- 📈 Analyse de données
-- 🤖 Intelligence Artificielle
-- 🧠 Machine Learning
-- 📊 Business Intelligence
+- 📈 Analyse des ventes
 - 📦 Gestion des stocks
-- 💰 Analyse des ventes
-- 📉 Prévisions et modélisation
+- 📉 Prévisions
+- 📊 Business Intelligence
+- 📑 Reporting automatisé
+- 📚 Analyse statistique
 
 ---
 
-## 🛠️ Technologies
+# 🛠 Technologies
 
-| Data | IA | Développement |
-|------|----|---------------|
-| Python | Scikit-Learn | Git |
-| Pandas | TensorFlow | Docker |
-| NumPy | PyTorch | SQL |
-| Matplotlib | NLP | Power BI |
+### Analyse de données
+
+- R
+- tidyverse
+- dplyr
+- ggplot2
+- readr
+- lubridate
+- janitor
+
+### Visualisation
+
+- ggplot2
+- plotly
+- flexdashboard
+- Quarto
+
+### Développement
+
+- RStudio
+- Git
+- GitHub
+
+### À venir
+
+- Python
+- Pandas
+- Scikit-Learn
+- Power BI
 
 ---
 
-## 🚀 Projets
+# 🚀 Les projets
 
-Les projets seront publiés progressivement dans cette organisation.
+Chaque dépôt documentera :
 
-Chaque dépôt comprendra :
-
-- une présentation du problème étudié ;
-- les jeux de données utilisés ;
-- la méthodologie d'analyse ;
-- les résultats obtenus ;
-- les pistes d'amélioration.
-
----
-
-## 🌱 Pourquoi cette organisation ?
-
-L'objectif est de documenter mon évolution, d'expérimenter de nouvelles approches en Data Science et de constituer un portfolio de projets concrets autour de l'analyse de données et de l'Intelligence Artificielle appliquées au secteur pharmaceutique.
+- le contexte métier ;
+- les données utilisées ;
+- la préparation des données ;
+- les analyses réalisées ;
+- les visualisations ;
+- les conclusions.
 
 ---
 
-⭐ Merci pour votre visite !
+# 🌱 Ma démarche
+
+Tous les projets sont réalisés à partir de données publiques ou librement accessibles.
+
+Ils ont pour objectif de développer mes compétences en analyse de données, en statistiques et en Intelligence Artificielle, tout en partageant des travaux reproductibles.
+
+---
+
+# 📫 Contact
+
+📍 France
+
+💼 LinkedIn : *(à compléter)*
+
+---
+
+⭐ Merci de votre visite !
